@@ -26,9 +26,9 @@
     "tw-animate-css": "^1.2.5"
   },
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start"
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start"
   },
   "devDependencies": {
     "@types/node": "22.13.17",
